@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>เรื่องที่ต้องดูก่อน Avenger Doomdays — คู่มือ &amp; ลำดับการดูพร้อมภาพประกอบ</title>
+    <meta
+      name="description"
+      content="รวมเรื่องที่ต้องดูก่อน Avenger Doomdays เรื่องที่ถ้าดูจะดี สาย NewS ลำดับการดูแบบไม่งง และสรุประบบ Multiverse ปัจจุบัน"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container navbar-inner">
+        <a href="#" class="brand">
+          <span class="brand-badge">A</span>
+          <span class="brand-text">Avenger <span class="accent">Doomdays</span> Guide</span>
+        </a>
+
+        <nav class="nav-links" aria-label="เมนูหลัก">
+          <a href="#watchlist">เรื่องที่ต้องดู</a>
+          <a href="#watch-order">ลำดับการดู</a>
+          <a href="#multiverse">ระบบ Multiverse</a>
+        </nav>
+
+        <div class="nav-right">
+          <a href="#watchlist" id="nav-progress-pill" class="nav-cta">
+            ดูแล้ว 0 / 15 เรื่อง
+          </a>
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="mobile-menu-btn"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="เปิดเมนูนำทาง"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" class="mobile-nav" aria-label="เมนูมือถือ" hidden>
+        <div class="container mobile-nav-inner">
+          <a href="#watchlist" class="mobile-nav-link">เรื่องที่ต้องดู (15 เรื่อง)</a>
+          <a href="#watch-order" class="mobile-nav-link">ลำดับการดู (ถ้าไม่อยากให้งง)</a>
+          <a href="#multiverse" class="mobile-nav-link">ระบบ Multiverse (**มีสปอย**)</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <div class="hero-pill">
+            <span class="dot"></span>
+            คู่มือเตรียมตัวฉบับสมบูรณ์ • ครบ 15 เรื่อง + แผนผังลำดับการดู + ระบบ Multiverse
+          </div>
+
+          <h1 class="hero-title">
+            เรื่องที่ต้องดูก่อน
+            <span class="gradient-text">AVENGER DOOMDAYS</span>
+          </h1>
+
+          <p class="hero-description">
+            รวมหนังและซีรีส์ Marvel ที่ต้องดูก่อน เรื่องที่ถ้าดูจะดี กลุ่มอัปเดตสาย NewS
+            พร้อมแผนผัง <strong>ลำดับการดู (ถ้าไม่อยากให้งง)</strong> และคำอธิบายระบบ
+            Multiverse ฉบับเข้าใจง่าย
+          </p>
+
+          <div class="hero-actions">
+            <a href="#watchlist" class="btn btn-primary">
+              ดูรายชื่อทั้ง 15 เรื่องพร้อมโปสเตอร์
+            </a>
+            <a href="#watch-order" class="btn btn-secondary">
+              ดูลำดับการดู (ถ้าไม่อยากให้งง)
+            </a>
+            <a href="#multiverse" class="btn btn-outline-warn">
+              ระบบ Multiverse (**มีสปอย**)
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1: Watchlist with Posters -->
+      <section id="watchlist" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>รายการหนังและซีรีส์แนะนำ (15 เรื่อง)</h2>
+            <p>
+              แยกหมวดตามระดับความสำคัญ: <strong>เรื่องที่ต้องดูก่อน</strong>,
+              <strong>เรื่องที่ถ้าดูจะดี</strong> และ <strong>กลุ่ม NewS (Wanda / Agatha / Vision)</strong>
+            </p>
+          </div>
+
+          <div class="controls-panel">
+            <div class="controls-top">
+              <div class="progress-block">
+                <div class="progress-meta">
+                  <span>ความคืบหน้าการดูของคุณ</span>
+                  <span id="progress-badge" class="progress-badge">0 / 15 เรื่อง (0%)</span>
+                </div>
+                <div class="progress-track">
+                  <div id="progress-fill" class="progress-fill" style="width: 0%"></div>
+                </div>
+              </div>
+
+              <div class="controls-right">
+                <button type="button" id="btn-reset" class="reset-btn" hidden>
+                  ล้างที่ติ๊กไว้
+                </button>
+              </div>
+            </div>
+
+            <div class="controls-bottom">
+              <div id="group-filters" class="filter-pills" role="group" aria-label="กรองตามหมวด"></div>
+
+              <div id="status-filters" class="status-tabs" role="group" aria-label="กรองตามสถานะการดู">
+                <button type="button" data-status="all" class="status-tab is-active">ทั้งหมด</button>
+                <button type="button" data-status="unwatched" class="status-tab">ยังไม่ได้ดู</button>
+                <button type="button" data-status="watched" class="status-tab">ดูแล้ว</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="watchlist-grid" class="poster-grid"></div>
+        </div>
+      </section>
+
+      <!-- Section 2: Watch Order Flowchart (Pages 5-6) -->
+      <section id="watch-order" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <h2>ลำดับการดู (ถ้าไม่อยากให้งง)</h2>
+            <p>
+              แบ่งเส้นทางการดูออกเป็น 2 สายหลัก (สายไม่เกี่ยวกับ Multiverse และสายเกี่ยวกับ Multiverse)
+              พร้อมเรื่องเสริมและ 2 เรื่องปิดท้าย
+            </p>
+            <p class="mobile-swipe-hint">เลื่อนซ้าย-ขวาที่การ์ดเพื่อดูลำดับการดู →</p>
+          </div>
+
+          <div id="order-tracks" class="order-tracks"></div>
+        </div>
+      </section>
+
+      <!-- Section 3: Multiverse Lore (Pages 7-12) -->
+      <section id="multiverse" class="section">
+        <div class="container">
+          <div class="multiverse-head">
+            <div class="section-header" style="margin-bottom: 0">
+              <div class="spoiler-chip">**มีสปอย**</div>
+              <h2>ระบบเกี่ยวกับ MULTIVERSE ในปัจจุบัน</h2>
+              <p>
+                สรุปกติกาสำคัญหลังจบ Loki SS2 ทั้งเรื่อง Incursion, วิธีหยุด Incursion,
+                Absolute Point In Time และ Anchor Being
+              </p>
+            </div>
+
+            <button type="button" id="btn-toggle-spoiler" class="btn btn-secondary">
+              ซ่อนเนื้อหาสปอย
+            </button>
+          </div>
+
+          <div id="multiverse-grid" class="lore-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>เรื่องที่ต้องดูก่อน Avenger Doomdays • HTML, CSS &amp; JavaScript</p>
+        <p class="footer-note">บันทึกสถานะเรื่องที่ดูแล้วในเบราว์เซอร์อัตโนมัติ</p>
+      </div>
+    </footer>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
